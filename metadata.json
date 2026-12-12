@@ -1,0 +1,6 @@
+{
+  "name": "AniStream",
+  "description": "Premium anime streaming web app featuring real-time AniKotoAPI integration, smart player toolbar with intro/outro skip verification, and responsive dark/light modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
